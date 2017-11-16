@@ -50,7 +50,7 @@ function Concatenating()
     //"arguments" grants access to the function`s arguments    
     for(var i  = 0; i < arguments.length; i++)
     {	
-        //coverts the value in the list to string
+        //Coverts the value in the list to type "string"
         concat += String(arguments[i]);
     }
 	
@@ -61,7 +61,7 @@ function Concatenating()
 Concatenating("4", 2, " hours");
 ```
 In the listing above the function _**Concatenating**_ is called with three arguments even though 
-it is has no parameters. This is possible, because of the implicit local variable _**arguments**_
+it has no parameters. This is possible, because of the implicit local variable _**arguments**_
 which should be usable in every javascript function.
 
 📕 This kind of function is also known as [_variadic_ function](https://en.wikipedia.org/wiki/Variadic_function) 
