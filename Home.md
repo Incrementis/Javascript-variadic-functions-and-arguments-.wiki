@@ -50,7 +50,7 @@ function Concatenating()
     //"arguments" grants access to the function`s arguments    
     for(var i  = 0; i < arguments.length; i++)
     {	
-        //Coverts the value in the list to type "string"
+        //Converts the value in the list to type "string"
         concat += String(arguments[i]);
     }
 	
@@ -67,6 +67,37 @@ which should be usable in every javascript function.
 📕 This kind of function is also known as [_variadic_ function](https://en.wikipedia.org/wiki/Variadic_function) 
 or also known as [_variable-arity_ function](https://www.webopedia.com/TERM/A/arity.html). 
 
+It seems that it is a good idea that whenever a variable-arity function is provided, 
+one should provide also a fixed-arity version of that function. 
 
+This could be done by implementing the variadic function as a small wrapper 
+which contains the fixed-arity version in its definition. An example follows:
+
+```javascript 
+//Fixed-arity version - Takes an array as argument
+function Concatenating(a)
+{
+    var concat = "";
+        
+    for(var i  = 0; i < a.length; i++)
+    {	
+        //Converts the value in the list to type "string"
+        concat += String(a[i]);
+    }
+	
+    return concat;
+}
+
+//Fixed-arity version - Takes seperated arguments
+function Concate()
+{
+   return Concatenating(arguments);
+}
+
+//Outputs "42 hours"
+Concatenating(["4", 2, " hours"]);
+//Outputs "Hello World"
+Concate("Hello", " W", "or", "ld");
+```
 
 STILL IN WORK!!!
