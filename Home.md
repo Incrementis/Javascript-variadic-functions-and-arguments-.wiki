@@ -100,4 +100,11 @@ Concatenating(["4", 2, " hours"]);
 Concate("Hello", " W", "or", "ld");
 ```
 
+The reason behind this, it seems, is to avoid using the javascript`s method [_**apply**_](https://github.com/Incrementis/Javascript-use-of-apply-/wiki) and thus improving the code readability.
+
+## Content
+The user interaction part, after inserting some inputs, could look like the content as seen below by starting "**index.html**" in a web browser.
+
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-variadic-functions-and-arguments-/blob/master/wiki_images/Figure1.png)
+
 STILL IN WORK!!!
