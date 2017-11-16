@@ -113,4 +113,4 @@ The user interaction part, after inserting some inputs, could look like the cont
 
 * 🅱️ utton "_VARIADIC_" uses the variadic function version and calculates the average value given by the textarea`s function _**calcAverage**_. All it needs is to give the to be calculated values as arguments to _**calcAverage**_.  
 
-The colored areas partly are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
+The colored areas partly are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files (folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
