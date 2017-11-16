@@ -107,10 +107,10 @@ The user interaction part, after inserting some inputs, could look like the cont
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-variadic-functions-and-arguments-/blob/master/wiki_images/Figure1.png)
 
-* 🅱️ utton "_GENERATE_" generates an NxM matrix an activates complete specific area which is pointed with a blue arrow in the picture
+* 🅱️ utton "_GENERATE_" generates an NxM matrix and activates a complete specific area which is pointed with a blue arrow in the picture
 
 * 🅱️ utton "_FIXED_" uses the fixed-arity function version and calculates the average value given by the matrix
 
-* 🅱️ utton "_VARIADIC_" uses the variadic function version and calculates the average value given by the Textareas function _**calcAverage**_. All it needs is to give the values as arguments to _**calcAverage**_.  
+* 🅱️ utton "_VARIADIC_" uses the variadic function version and calculates the average value given by the textarea`s function _**calcAverage**_. All it needs is to give the to be calculated values as arguments to _**calcAverage**_.  
 
 The colored areas partly are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
