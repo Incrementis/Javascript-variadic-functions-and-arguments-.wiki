@@ -62,9 +62,11 @@ Concatenating("4", 2, " hours");
 ```
 In the listing above the function _**Concatenating**_ is called with three arguments even though 
 it is has no parameters. This is possible, because of the implicit local variable _**arguments**_
-which could be found within every javascript function.
+which should be usable in every javascript function.
 
-This kind of function is also known as [_variadic_ functions](https://en.wikipedia.org/wiki/Variadic_function) 
-or also known as [_variable-arity_ functions](https://www.webopedia.com/TERM/A/arity.html). 
+📕 This kind of function is also known as [_variadic_ function](https://en.wikipedia.org/wiki/Variadic_function) 
+or also known as [_variable-arity_ function](https://www.webopedia.com/TERM/A/arity.html). 
+
+
 
 STILL IN WORK!!!
