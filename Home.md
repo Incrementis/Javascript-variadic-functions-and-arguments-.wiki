@@ -32,7 +32,7 @@ The following example should note that argument is not the same as parameter.
 //"a" and "b" are parameters
 function anyFunction(a,b)
 {
-    retunr a + b;
+    return a + b;
 }
 
 var anyVariable = 2;
